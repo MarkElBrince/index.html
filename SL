@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Share Your Location</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&display=swap');
+
+- { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+font-family: ‘Nunito’, sans-serif;
+background: #f0f4f8;
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 24px;
+}
+
+.card {
+background: white;
+border-radius: 28px;
+max-width: 380px;
+width: 100%;
+overflow: hidden;
+box-shadow: 0 8px 40px rgba(0,0,0,0.10);
+}
+
+.header {
+background: linear-gradient(135deg, #1A73E8, #0D47A1);
+padding: 32px 24px 28px;
+text-align: center;
+position: relative;
+}
+
+.header::after {
+content: ‘’;
+position: absolute;
+bottom: -20px;
+left: 0; right: 0;
+height: 40px;
+background: white;
+border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+.pin {
+font-size: 52px;
+display: block;
+margin-bottom: 10px;
+animation: bounce 1.8s ease-in-out infinite;
+}
+
+@keyframes bounce {
+0%, 100% { transform: translateY(0); }
+50% { transform: translateY(-8px); }
+}
+
+.header h1 {
+color: white;
+font-size: 22px;
+font-weight: 900;
+letter-spacing: -0.3px;
+}
+
+.header p {
+color: rgba(255,255,255,0.8);
+font-size: 13px;
+margin-top: 4px;
+}
+
+.body {
+padding: 36px 24px 28px;
+}
+
+.label {
+font-size: 11px;
+font-weight: 700;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: #1A73E8;
+margin-bottom: 16px;
+text-align: center;
+}
+
+.steps {
+display: flex;
+flex-direction: column;
+gap: 12px;
+margin-bottom: 28px;
+}
+
+.step {
+display: flex;
+align-items: center;
+gap: 14px;
+background: #f8faff;
+border: 1.5px solid #e8f0fe;
+border-radius: 16px;
+padding: 14px 16px;
+animation: slideIn 0.4s ease both;
+}
+
+.step:nth-child(1) { animation-delay: 0.1s; }
+.step:nth-child(2) { animation-delay: 0.2s; }
+.step:nth-child(3) { animation-delay: 0.3s; }
+.step:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes slideIn {
+from { opacity: 0; transform: translateX(-16px); }
+to   { opacity: 1; transform: translateX(0); }
+}
+
+.step-num {
+width: 32px;
+height: 32px;
+background: linear-gradient(135deg, #1A73E8, #0D47A1);
+color: white;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 15px;
+font-weight: 900;
+flex-shrink: 0;
+}
+
+.step-text {
+font-size: 14px;
+font-weight: 600;
+color: #1a1a2e;
+line-height: 1.4;
+}
+
+.step-text span {
+background: #e8f0fe;
+color: #1A73E8;
+padding: 1px 7px;
+border-radius: 6px;
+font-weight: 700;
+}
+
+.cta {
+background: linear-gradient(135deg, #25D366, #128C7E);
+color: white;
+border: none;
+width: 100%;
+padding: 16px;
+border-radius: 16px;
+font-family: ‘Nunito’, sans-serif;
+font-size: 16px;
+font-weight: 900;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+text-decoration: none;
+transition: transform 0.15s, box-shadow 0.15s;
+box-shadow: 0 4px 16px rgba(37,211,102,0.35);
+}
+
+.cta:active { transform: scale(0.97); }
+
+.footer {
+text-align: center;
+margin-top: 16px;
+font-size: 12px;
+color: #aaa;
+}
+
+.footer strong { color: #25D366; }
+</style>
+
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <span class="pin">📍</span>
+    <h1>Share Your Location</h1>
+    <p>Follow the steps below</p>
+  </div>
+
+  <div class="body">
+    <div class="label">How to send</div>
+
+```
+<div class="steps">
+  <div class="step">
+    <div class="step-num">1</div>
+    <div class="step-text">Google Maps is opening — allow location access if asked</div>
+  </div>
+  <div class="step">
+    <div class="step-num">2</div>
+    <div class="step-text">Tap the <span>Share ↗</span> button in Google Maps</div>
+  </div>
+  <div class="step">
+    <div class="step-num">3</div>
+    <div class="step-text">Choose <span>WhatsApp</span> from the share list</div>
+  </div>
+  <div class="step">
+    <div class="step-num">4</div>
+    <div class="step-text">Tap <span>Send ✅</span> — location delivered!</div>
+  </div>
+</div>
+
+<a class="cta" href="https://maps.google.com/?q=my+location">
+  🗺️ Open Google Maps
+</a>
+
+<div class="footer">Sending to <strong>+201224937364</strong></div>
+```
+
+  </div>
+</div>
+</body>
+</html>
